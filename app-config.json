@@ -1,0 +1,1289 @@
+ {
+  "all": [
+    {
+      "id": "all-banner-1",
+      "type": "carousel",
+      "data": [
+        "https://cdn.shopify.com/s/files/1/0748/3677/0916/files/Search_Projects____Photos_videos_logos_illustrations_and_branding.jpg?v=1764312447",
+        "https://cdn.shopify.com/s/files/1/0748/3677/0916/files/WGY___FOR_BABY.jpg?v=1764312453"
+      ],
+      "carouselConfig": {
+        "autoPlay": true,
+        "autoPlayInterval": 3000,
+        "loop": true,
+        "height": 0.5,
+        "resizeMode": "cover"
+      },
+      "styles": {
+        "container": {},
+        "imageContainer": {},
+        "image": {
+          "width": "100%"
+        },
+        "img": {}
+      }
+    },
+    {
+      "id": "all-grid-1",
+      "type": "grid",
+      "collectionIds": [
+        {
+          "id": "gid://shopify/Collection/507748548897",
+          "name": ""
+        },
+        {
+          "id": "gid://shopify/Collection/507765424417",
+          "name": ""
+        },
+        {
+          "id": "gid://shopify/Collection/507741176097",
+          "name": ""
+        },
+        {
+          "id": "gid://shopify/Collection/507746058529",
+          "name": ""
+        },
+        {
+          "id": "gid://shopify/Collection/507764408609",
+          "name": ""
+        },
+        {
+          "id": "gid://shopify/Collection/507774861601",
+          "name": ""
+        },
+        {
+          "id": "gid://shopify/Collection/507775549729",
+          "name": ""
+        },
+        {
+          "id": "gid://shopify/Collection/507788427553",
+          "name": ""
+        },
+        {
+          "id": "gid://shopify/Collection/507762704673",
+          "name": ""
+        }
+      ],
+      "title": "Shop by Brand",
+      "gridConfig": {
+        "numColumns": 3,
+        "colGap": 20,
+        "rowGap": 20,
+        "limit": 0,
+        "resizeMode": "contain"
+      },
+      "styles": {
+        "container": {
+          "marginVertical": 15,
+          "paddingHorizontal": 20
+        },
+        "title": {
+          "marginBottom": 15,
+          "fontSize": 20,
+          "fontWeight": "700",
+          "paddingHorizontal": 20,
+          "letterSpacing": 0.3
+        },
+        "image": {
+          "width": "100%",
+          "borderRadius": 20
+        },
+        "imageContainer": {
+          "padding": 10,
+          "borderRadius": 20,
+          "backgroundColor": "#FFFFFF",
+          "overflow": "visible",
+          "shadowColor": "#000",
+          "shadowOffset": {
+            "width": 0,
+            "height": 2
+          },
+          "shadowOpacity": 0.1,
+          "shadowRadius": 4,
+          "elevation": 3
+        },
+        "text": {
+          "color": "#666666",
+          "textAlign": "center"
+        }
+      }
+    },
+    {
+      "id": "all-product-list-1",
+      "type": "horizontalProductList",
+      "collectionIds": [
+        "gid://shopify/Collection/507750875425"
+      ],
+      "title": "Featured Products",
+      "productListConfig": {
+        "limit": 10,
+        "itemsPerView": 1.5,
+        "filters": {
+          "enabled": true,
+          "fastFilters": [
+            {
+              "key": "price",
+              "label": "Price",
+              "type": "single",
+              "options": [
+                {
+                  "key": "under-500",
+                  "label": "Under ₹500",
+                  "value": "0-500"
+                },
+                {
+                  "key": "500-1000",
+                  "label": "₹500 - ₹1000",
+                  "value": "500-1000"
+                },
+                {
+                  "key": "1000-2000",
+                  "label": "₹1000 - ₹2000",
+                  "value": "1000-2000"
+                },
+                {
+                  "key": "above-2000",
+                  "label": "Above ₹2000",
+                  "value": "2000-999999"
+                }
+              ]
+            },
+            {
+              "key": "inStock",
+              "label": "Availability",
+              "type": "single",
+              "options": [
+                {
+                  "key": "in-stock",
+                  "label": "In Stock",
+                  "value": true
+                },
+                {
+                  "key": "out-of-stock",
+                  "label": "Out of Stock",
+                  "value": false
+                }
+              ]
+            }
+          ],
+          "sort": {
+            "enabled": true,
+            "defaultSort": "relevance",
+            "options": [
+              {
+                "key": "relevance",
+                "label": "Relevance"
+              },
+              {
+                "key": "price_asc",
+                "label": "Price: Low to High"
+              },
+              {
+                "key": "price_desc",
+                "label": "Price: High to Low"
+              },
+              {
+                "key": "name_asc",
+                "label": "Name: A to Z"
+              },
+              {
+                "key": "newest",
+                "label": "Newest First"
+              }
+            ]
+          }
+        }
+      },
+      "styles": {
+        "container": {
+          "marginBottom": 15
+        },
+        "content": {}
+      }
+    },
+    {
+      "id": "all-image-banner-1",
+      "type": "imageBanner",
+      "title": "",
+      "imageBannerConfig": {
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0961/2787/7409/files/baby-girl-fashion-with-a-text-on-it-girls-fashion.png?v=1765292355",
+        "height": 200,
+        "alignSelf": "flex-start",
+        "borderRadius": 12,
+        "resizeMode": "cover"
+      },
+      "styles": {
+        "container": {
+          "marginHorizontal": 0,
+          "paddingHorizontal": 0
+        },
+        "wrapper": {
+          "paddingHorizontal": 0,
+          "marginHorizontal": 0
+        }
+      }
+    },
+    {
+      "id": "all-grid-shop-by-age-girls",
+      "type": "grid",
+      "collectionIds": [
+        {
+          "id": "gid://shopify/Collection/507750940961",
+          "name": "0-3 M"
+        },
+        {
+          "id": "gid://shopify/Collection/507751104801",
+          "name": "3-6 M"
+        },
+        {
+          "id": "gid://shopify/Collection/507751366945",
+          "name": "6-9 M"
+        },
+        {
+          "id": "gid://shopify/Collection/507753234721",
+          "name": "9-12 M"
+        },
+        {
+          "id": "gid://shopify/Collection/507753431329",
+          "name": "12-18 M"
+        },
+        {
+          "id": "gid://shopify/Collection/507753496865",
+          "name": "18-24 M"
+        },
+        {
+          "id": "gid://shopify/Collection/507753660705",
+          "name": "2-3 Y"
+        },
+        {
+          "id": "gid://shopify/Collection/507753726241",
+          "name": "3-4 Y"
+        },
+        {
+          "id": "gid://shopify/Collection/507754053921",
+          "name": "4-5 Y"
+        },
+        {
+          "id": "gid://shopify/Collection/507754184993",
+          "name": "5-6 Y"
+        },
+        {
+          "id": "gid://shopify/Collection/507754447137",
+          "name": "6-7 Y"
+        }
+      ],
+      "title": "",
+      "gridConfig": {
+        "numColumns": 4,
+        "colGap": 20,
+        "rowGap": 20,
+        "limit": 0,
+        "resizeMode": "cover"
+      },
+      "styles": {
+        "container": {
+          "marginVertical": 15,
+          "marginHorizontal": 20
+        },
+        "title": {
+          "marginBottom": 15,
+          "fontSize": 20,
+          "fontWeight": "700",
+          "letterSpacing": 0.3
+        },
+        "imageContainer": {
+          "borderRadius": 20,
+          "backgroundColor": "#FFFFFF",
+          "shadowColor": "#000",
+          "shadowOffset": {
+            "width": 0,
+            "height": 2
+          },
+          "shadowOpacity": 0.1,
+          "shadowRadius": 4,
+          "elevation": 3
+        },
+        "text": {
+          "color": "#666666",
+          "textAlign": "center"
+        }
+      }
+    },
+    {
+      "id": "all-image-banner-2",
+      "type": "imageBanner",
+      "title": "",
+      "imageBannerConfig": {
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0961/2787/7409/files/boys-fashion-with-a-text-on-the-image-boys-fashion.png?v=1765291936",
+        "height": 150,
+        "borderRadius": 12,
+        "resizeMode": "cover"
+      },
+      "styles": {
+        "container": {
+          "marginTop": 25
+        },
+        "wrapper": {}
+      }
+    },
+    {
+      "id": "all-grid-shop-by-age-boys",
+      "type": "grid",
+      "collectionIds": [
+        {
+          "id": "gid://shopify/Collection/507751039265",
+          "name": "0-3 M"
+        },
+        {
+          "id": "gid://shopify/Collection/507751170337",
+          "name": "3-6 M"
+        },
+        {
+          "id": "gid://shopify/Collection/507753169185",
+          "name": "6-9 M"
+        },
+        {
+          "id": "gid://shopify/Collection/507753300257",
+          "name": "9-12 M"
+        },
+        {
+          "id": "gid://shopify/Collection/507753464097",
+          "name": "12-18 M"
+        },
+        {
+          "id": "gid://shopify/Collection/507753529633",
+          "name": "18-24 M"
+        },
+        {
+          "id": "gid://shopify/Collection/507753693473",
+          "name": "2-3 Y"
+        },
+        {
+          "id": "gid://shopify/Collection/507753922849",
+          "name": "3-4 Y"
+        },
+        {
+          "id": "gid://shopify/Collection/507754119457",
+          "name": "4-5 Y"
+        },
+        {
+          "id": "gid://shopify/Collection/507754316065",
+          "name": "5-6 Y"
+        },
+        {
+          "id": "gid://shopify/Collection/507754447137",
+          "name": "6-7 Y"
+        }
+      ],
+      "gridConfig": {
+        "numColumns": 4,
+        "colGap": 20,
+        "rowGap": 20,
+        "limit": 0,
+        "resizeMode": "cover"
+      },
+      "styles": {
+        "container": {
+          "marginVertical": 15,
+          "marginHorizontal": 20
+        },
+        "title": {
+          "marginBottom": 15,
+          "fontSize": 20,
+          "fontWeight": "700",
+          "letterSpacing": 0.3
+        },
+        "imageContainer": {
+          "padding": 0,
+          "borderRadius": 20,
+          "backgroundColor": "#FFFFFF",
+          "shadowColor": "#000",
+          "shadowOffset": {
+            "width": 0,
+            "height": 2
+          },
+          "shadowOpacity": 0.1,
+          "shadowRadius": 4,
+          "elevation": 3
+        },
+        "text": {
+          "color": "#666666",
+          "textAlign": "center"
+        }
+      }
+    },
+    {
+      "id": "all-image-banner-3",
+      "type": "imageBanner",
+      "title": "",
+      "imageBannerConfig": {
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0961/2787/7409/collections/toys.png?v=1765294070",
+        "height": 150,
+        "borderRadius": 12,
+        "resizeMode": "cover"
+      },
+      "styles": {
+        "container": {
+          "marginTop": 25
+        },
+        "wrapper": {
+          "marginHorizontal": 0
+        }
+      }
+    },
+    {
+      "id": "all-grid-toys",
+      "type": "grid",
+      "collectionIds": [
+        {
+          "id": "gid://shopify/Collection/507746582817",
+          "name": ""
+        },
+        {
+          "id": "gid://shopify/Collection/507747434785",
+          "name": ""
+        },
+        {
+          "id": "gid://shopify/Collection/507747303713",
+          "name": ""
+        },
+        {
+          "id": "gid://shopify/Collection/507746615585",
+          "name": ""
+        },
+        {
+          "id": "gid://shopify/Collection/507747139873",
+          "name": ""
+        },
+        {
+          "id": "gid://shopify/Collection/507747107105",
+          "name": ""
+        },
+        {
+          "id": "gid://shopify/Collection/507747402017",
+          "name": ""
+        },
+        {
+          "id": "gid://shopify/Collection/507747369249",
+          "name": ""
+        },
+        {
+          "id": "gid://shopify/Collection/507747238177",
+          "name": ""
+        },
+        {
+          "id": "gid://shopify/Collection/507748483361",
+          "name": ""
+        }
+      ],
+      "title": "",
+      "gridConfig": {
+        "numColumns": 4,
+        "colGap": 20,
+        "rowGap": 20,
+        "limit": 0
+      },
+      "styles": {
+        "container": {
+          "marginVertical": 15,
+          "marginHorizontal": 20
+        },
+        "title": {
+          "marginBottom": 15,
+          "fontSize": 20,
+          "fontWeight": "700",
+          "letterSpacing": 0.3
+        },
+        "imageContainer": {
+          "borderRadius": 20,
+          "backgroundColor": "#FFFFFF",
+          "shadowColor": "#000",
+          "shadowOffset": {
+            "width": 0,
+            "height": 2
+          },
+          "shadowOpacity": 0.1,
+          "shadowRadius": 4,
+          "elevation": 3
+        },
+        "text": {
+          "color": "#666666",
+          "textAlign": "center"
+        }
+      }
+    },
+    {
+      "id": "all-product-list-2",
+      "type": "horizontalProductList",
+      "collectionIds": [
+        "gid://shopify/Collection/507806449953"
+      ],
+      "itemsPerView": 1,
+      "title": "",
+      "productListConfig": {
+        "itemsPerView": 1.5,
+        "limit": 10,
+        "filters": {
+          "enabled": true,
+          "fastFilters": [
+            {
+              "key": "price",
+              "label": "Price",
+              "type": "single",
+              "options": [
+                {
+                  "key": "under-500",
+                  "label": "Under ₹500",
+                  "value": "0-500"
+                },
+                {
+                  "key": "500-1000",
+                  "label": "₹500 - ₹1000",
+                  "value": "500-1000"
+                },
+                {
+                  "key": "1000-2000",
+                  "label": "₹1000 - ₹2000",
+                  "value": "1000-2000"
+                },
+                {
+                  "key": "above-2000",
+                  "label": "Above ₹2000",
+                  "value": "2000-999999"
+                }
+              ]
+            },
+            {
+              "key": "inStock",
+              "label": "Availability",
+              "type": "single",
+              "options": [
+                {
+                  "key": "in-stock",
+                  "label": "In Stock",
+                  "value": true
+                },
+                {
+                  "key": "out-of-stock",
+                  "label": "Out of Stock",
+                  "value": false
+                }
+              ]
+            }
+          ],
+          "sort": {
+            "enabled": true,
+            "defaultSort": "relevance",
+            "options": [
+              {
+                "key": "relevance",
+                "label": "Relevance"
+              },
+              {
+                "key": "price_asc",
+                "label": "Price: Low to High"
+              },
+              {
+                "key": "price_desc",
+                "label": "Price: High to Low"
+              },
+              {
+                "key": "name_asc",
+                "label": "Name: A to Z"
+              },
+              {
+                "key": "newest",
+                "label": "Newest First"
+              }
+            ]
+          }
+        }
+      },
+      "styles": {
+        "container": {},
+        "content": {}
+      }
+    },
+    {
+      "id": "girls-infinite-grid-1",
+      "type": "infiniteProductGrid",
+      "title": "New Arrivals",
+      "collectionIds": [
+        "gid://shopify/Collection/507740487969"
+      ],
+      "productGridConfig": {
+        "numColumns": 2,
+        "pageSize": 20,
+        "initialLoad": 20
+      },
+      "styles": {
+        "container": {
+          "marginVertical": 15
+        },
+        "title": {
+          "marginBottom": 15,
+          "fontSize": 20,
+          "fontWeight": "700",
+          "paddingHorizontal": 20,
+          "letterSpacing": 0.3
+        }
+      }
+    }
+  ],
+  "girls": [
+    {
+      "id": "all-banner-girls",
+      "type": "carousel",
+      "data": [
+        "https://cdn.shopify.com/s/files/1/0961/2787/7409/files/banner-for-girls-fashion-offer-new-winter-wear-collection_430x.png?v=1765298567",
+        "https://cdn.shopify.com/s/files/1/0961/2787/7409/files/banner-for-girls-fashion-offer-new-winter-wear-collection_e60f117c-1c92-4b82-8839-6954938cffcb_430x.png?v=1765298699"
+      ],
+      "carouselConfig": {
+        "autoPlay": true,
+        "autoPlayInterval": 3000,
+        "loop": true,
+        "height": 0.5
+      },
+      "styles": {
+        "container": {
+          "marginVertical": 0
+        },
+        "imageContainer": {},
+        "img": {}
+      }
+    },
+    {
+      "id": "girls-product-list-1",
+      "type": "horizontalProductList",
+      "title": "featured",
+      "collectionIds": [
+        "gid://shopify/Collection/507808678177"
+      ],
+      "productListConfig": {
+        "limit": 20
+      },
+      "styles": {
+        "container": {
+          "paddingVertical": 20
+        }
+      }
+    },
+    {
+      "id": "girls-image-banner-1",
+      "type": "imageBanner",
+      "title": "Featured",
+      "imageBannerConfig": {
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0961/2787/7409/files/girls-fashion-baby-banner_430x.png?v=1765336236",
+        "height": 200,
+        "borderRadius": 12,
+        "resizeMode": "cover"
+      },
+      "styles": {
+        "container": {},
+        "wrapper": {
+          "marginHorizontal": 0
+        }
+      }
+    },
+    {
+      "id": "all-grid-shop-by-age-girls",
+      "type": "grid",
+      "collectionIds": [
+        {
+          "id": "gid://shopify/Collection/507750940961",
+          "name": "0-3 M"
+        },
+        {
+          "id": "gid://shopify/Collection/507751104801",
+          "name": "3-6 M"
+        },
+        {
+          "id": "gid://shopify/Collection/507751366945",
+          "name": "6-9 M"
+        },
+        {
+          "id": "gid://shopify/Collection/507753234721",
+          "name": "9-12 M"
+        },
+        {
+          "id": "gid://shopify/Collection/507753431329",
+          "name": "12-18 M"
+        },
+        {
+          "id": "gid://shopify/Collection/507753496865",
+          "name": "18-24 M"
+        },
+        {
+          "id": "gid://shopify/Collection/507753660705",
+          "name": "2-3 Y"
+        },
+        {
+          "id": "gid://shopify/Collection/507753726241",
+          "name": "3-4 Y"
+        },
+        {
+          "id": "gid://shopify/Collection/507754053921",
+          "name": "4-5 Y"
+        },
+        {
+          "id": "gid://shopify/Collection/507754184993",
+          "name": "5-6 Y"
+        },
+        {
+          "id": "gid://shopify/Collection/507754447137",
+          "name": "6-7 Y"
+        }
+      ],
+      "title": "",
+      "gridConfig": {
+        "numColumns": 4,
+        "colGap": 20,
+        "rowGap": 20,
+        "limit": 0,
+        "resizeMode": "cover"
+      },
+      "styles": {
+        "container": {
+          "marginVertical": 15,
+          "paddingHorizontal": 20
+        },
+        "title": {
+          "marginBottom": 15,
+          "fontSize": 20,
+          "fontWeight": "700",
+          "letterSpacing": 0.3
+        },
+        "imageContainer": {
+          "borderRadius": 20,
+          "backgroundColor": "#FFFFFF",
+          "shadowColor": "#000",
+          "shadowOffset": {
+            "width": 0,
+            "height": 2
+          },
+          "shadowOpacity": 0.1,
+          "shadowRadius": 4,
+          "elevation": 3
+        },
+        "text": {
+          "color": "#666666",
+          "textAlign": "center"
+        }
+      }
+    },
+    {
+      "id": "girls-infinite-grid-1",
+      "type": "infiniteProductGrid",
+      "title": "All Products",
+      "collectionIds": [
+        "gid://shopify/Collection/507808678177"
+      ],
+      "productGridConfig": {
+        "numColumns": 2,
+        "pageSize": 20,
+        "initialLoad": 20
+      },
+      "styles": {
+        "container": {
+          "marginVertical": 15
+        },
+        "title": {
+          "marginBottom": 15,
+          "fontSize": 20,
+          "fontWeight": "700",
+          "paddingHorizontal": 20,
+          "letterSpacing": 0.3
+        }
+      }
+    }
+  ],
+  "boys": [
+    {
+      "id": "all-banner-girls",
+      "type": "carousel",
+      "data": [
+        "https://i.pinimg.com/736x/8d/66/18/8d661867badb34813d33fd209905ad4c.jpg",
+        "https://i.pinimg.com/1200x/0e/81/55/0e8155b541402fbca4108ddc47218a09.jpg"
+      ],
+      "carouselConfig": {
+        "autoPlay": true,
+        "autoPlayInterval": 3000,
+        "loop": true,
+        "height": 0.5
+      },
+      "styles": {
+        "container": {},
+        "imageContainer": {},
+        "img": {}
+      }
+    },
+    {
+      "id": "all-grid-shop-by-age-boys",
+      "type": "grid",
+      "collectionIds": [
+        {
+          "id": "gid://shopify/Collection/507751039265",
+          "name": "0-3 M"
+        },
+        {
+          "id": "gid://shopify/Collection/507751170337",
+          "name": "3-6 M"
+        },
+        {
+          "id": "gid://shopify/Collection/507753169185",
+          "name": "6-9 M"
+        },
+        {
+          "id": "gid://shopify/Collection/507753300257",
+          "name": "9-12 M"
+        },
+        {
+          "id": "gid://shopify/Collection/507753464097",
+          "name": "12-18 M"
+        },
+        {
+          "id": "gid://shopify/Collection/507753529633",
+          "name": "18-24 M"
+        },
+        {
+          "id": "gid://shopify/Collection/507753693473",
+          "name": "2-3 Y"
+        },
+        {
+          "id": "gid://shopify/Collection/507753922849",
+          "name": "3-4 Y"
+        },
+        {
+          "id": "gid://shopify/Collection/507754119457",
+          "name": "4-5 Y"
+        },
+        {
+          "id": "gid://shopify/Collection/507754316065",
+          "name": "5-6 Y"
+        },
+        {
+          "id": "gid://shopify/Collection/507754447137",
+          "name": "6-7 Y"
+        }
+      ],
+      "title": "Shop by Age",
+      "gridConfig": {
+        "numColumns": 3,
+        "colGap": 20,
+        "rowGap": 20,
+        "limit": 6,
+        "resizeMode": "cover"
+      },
+      "styles": {
+        "container": {
+          "marginVertical": 15,
+          "paddingHorizontal": 20
+        },
+        "title": {
+          "marginBottom": 15,
+          "fontSize": 20,
+          "paddingHorizontal": 20,
+          "fontWeight": "700",
+          "letterSpacing": 0.3
+        },
+        "imageContainer": {
+          "borderRadius": 20,
+          "backgroundColor": "#FFFFFF",
+          "shadowColor": "#000",
+          "shadowOffset": {
+            "width": 0,
+            "height": 2
+          },
+          "shadowOpacity": 0.1,
+          "shadowRadius": 4,
+          "elevation": 3
+        },
+        "text": {
+          "color": "#666666",
+          "textAlign": "center"
+        }
+      }
+    },
+    {
+      "id": "all-product-list-2",
+      "type": "horizontalProductList",
+      "collectionIds": [
+        "gid://shopify/Collection/507750875425"
+      ],
+      "title": "",
+      "productListConfig": {
+        "limit": 10,
+        "filters": {
+          "enabled": true,
+          "fastFilters": [
+            {
+              "key": "price",
+              "label": "Price",
+              "type": "single",
+              "options": [
+                {
+                  "key": "under-500",
+                  "label": "Under ₹500",
+                  "value": "0-500"
+                },
+                {
+                  "key": "500-1000",
+                  "label": "₹500 - ₹1000",
+                  "value": "500-1000"
+                },
+                {
+                  "key": "1000-2000",
+                  "label": "₹1000 - ₹2000",
+                  "value": "1000-2000"
+                },
+                {
+                  "key": "above-2000",
+                  "label": "Above ₹2000",
+                  "value": "2000-999999"
+                }
+              ]
+            },
+            {
+              "key": "inStock",
+              "label": "Availability",
+              "type": "single",
+              "options": [
+                {
+                  "key": "in-stock",
+                  "label": "In Stock",
+                  "value": true
+                },
+                {
+                  "key": "out-of-stock",
+                  "label": "Out of Stock",
+                  "value": false
+                }
+              ]
+            }
+          ],
+          "sort": {
+            "enabled": true,
+            "defaultSort": "relevance",
+            "options": [
+              {
+                "key": "relevance",
+                "label": "Relevance"
+              },
+              {
+                "key": "price_asc",
+                "label": "Price: Low to High"
+              },
+              {
+                "key": "price_desc",
+                "label": "Price: High to Low"
+              },
+              {
+                "key": "name_asc",
+                "label": "Name: A to Z"
+              },
+              {
+                "key": "newest",
+                "label": "Newest First"
+              }
+            ]
+          }
+        }
+      },
+      "styles": {
+        "container": {},
+        "content": {}
+      }
+    },
+    {
+      "id": "girls-infinite-grid-1",
+      "type": "infiniteProductGrid",
+      "title": "New Arrivals",
+      "collectionIds": [
+        "gid://shopify/Collection/507740487969"
+      ],
+      "productGridConfig": {
+        "numColumns": 2,
+        "pageSize": 20,
+        "initialLoad": 20
+      },
+      "styles": {
+        "container": {
+          "marginVertical": 15
+        },
+        "title": {
+          "marginBottom": 15,
+          "fontSize": 20,
+          "fontWeight": "700",
+          "paddingHorizontal": 20,
+          "letterSpacing": 0.3
+        }
+      }
+    },
+    {
+      "id": "all-banner-girls",
+      "type": "carousel",
+      "data": [
+        "https://i.pinimg.com/736x/8d/66/18/8d661867badb34813d33fd209905ad4c.jpg"
+      ],
+      "styles": {
+        "container": {},
+        "imageContainer": {},
+        "img": {}
+      }
+    },
+    {
+      "id": "all-grid-shop-by-age-boys-1",
+      "type": "grid",
+      "collectionIds": [
+        {
+          "id": "gid://shopify/Collection/507753693473",
+          "name": "2-3 Y"
+        },
+        {
+          "id": "gid://shopify/Collection/507753922849",
+          "name": "3-4 Y"
+        },
+        {
+          "id": "gid://shopify/Collection/507754119457",
+          "name": "4-5 Y"
+        },
+        {
+          "id": "gid://shopify/Collection/507754316065",
+          "name": "5-6 Y"
+        },
+        {
+          "id": "gid://shopify/Collection/507754447137",
+          "name": "6-7 Y"
+        }
+      ],
+      "title": "Shop by Age",
+      "gridConfig": {
+        "numColumns": 3,
+        "colGap": 20,
+        "rowGap": 20,
+        "limit": 6,
+        "resizeMode": "cover"
+      },
+      "styles": {
+        "container": {
+          "marginVertical": 15,
+          "paddingHorizontal": 20
+        },
+        "title": {
+          "marginBottom": 15,
+          "fontSize": 20,
+          "paddingHorizontal": 20,
+          "fontWeight": "700",
+          "letterSpacing": 0.3
+        },
+        "imageContainer": {
+          "borderRadius": 20,
+          "backgroundColor": "#FFFFFF",
+          "shadowColor": "#000",
+          "shadowOffset": {
+            "width": 0,
+            "height": 2
+          },
+          "shadowOpacity": 0.1,
+          "shadowRadius": 4,
+          "elevation": 3
+        },
+        "text": {
+          "color": "#666666",
+          "textAlign": "center"
+        }
+      }
+    },
+    {
+      "id": "girls-infinite-grid-1",
+      "type": "infiniteProductGrid",
+      "title": "Fashion for Lil' Toes",
+      "collectionIds": [
+        "gid://shopify/Collection/507741208865"
+      ],
+      "productGridConfig": {
+        "numColumns": 2,
+        "pageSize": 20,
+        "initialLoad": 20
+      },
+      "styles": {
+        "container": {
+          "marginVertical": 15
+        },
+        "title": {
+          "marginBottom": 15,
+          "fontSize": 20,
+          "fontWeight": "700",
+          "paddingHorizontal": 20,
+          "letterSpacing": 0.3
+        }
+      }
+    }
+  ],
+  "babycare": [],
+  "mothercare": [],
+  "toys": [
+    {
+      "id": "toys-banner-1",
+      "type": "carousel",
+      "data": [
+        "https://cdn.shopify.com/s/files/1/0961/2787/7409/collections/toys.png?v=1765294070"
+      ],
+      "carouselConfig": {
+        "autoPlay": true,
+        "autoPlayInterval": 3000,
+        "loop": true,
+        "height": 0.5
+      },
+      "styles": {
+        "container": {
+          "marginVertical": 0
+        },
+        "imageContainer": {},
+        "img": {}
+      }
+    },
+    {
+      "id": "toys-product-list-1",
+      "type": "horizontalProductList",
+      "title": "Featured Toys",
+      "collectionIds": [
+        "gid://shopify/Collection/507746582817"
+      ],
+      "productListConfig": {
+        "limit": 20
+      },
+      "styles": {
+        "container": {
+          "paddingVertical": 20
+        }
+      }
+    },
+    {
+      "id": "toys-image-banner-1",
+      "type": "imageBanner",
+      "title": "Explore Toys",
+      "imageBannerConfig": {
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0961/2787/7409/collections/toys.png?v=1765294070",
+        "height": 200,
+        "borderRadius": 12,
+        "resizeMode": "cover"
+      },
+      "styles": {
+        "container": {
+          "marginTop": 25
+        },
+        "wrapper": {
+          "marginHorizontal": 0
+        }
+      }
+    },
+    {
+      "id": "toys-grid-collections",
+      "type": "grid",
+      "collectionIds": [
+        {
+          "id": "gid://shopify/Collection/507746582817",
+          "name": ""
+        },
+        {
+          "id": "gid://shopify/Collection/507747434785",
+          "name": ""
+        },
+        {
+          "id": "gid://shopify/Collection/507747303713",
+          "name": ""
+        },
+        {
+          "id": "gid://shopify/Collection/507746615585",
+          "name": ""
+        },
+        {
+          "id": "gid://shopify/Collection/507747139873",
+          "name": ""
+        },
+        {
+          "id": "gid://shopify/Collection/507747107105",
+          "name": ""
+        },
+        {
+          "id": "gid://shopify/Collection/507747402017",
+          "name": ""
+        },
+        {
+          "id": "gid://shopify/Collection/507747369249",
+          "name": ""
+        },
+        {
+          "id": "gid://shopify/Collection/507747238177",
+          "name": ""
+        },
+        {
+          "id": "gid://shopify/Collection/507748483361",
+          "name": ""
+        }
+      ],
+      "title": "Shop by Category",
+      "gridConfig": {
+        "numColumns": 4,
+        "colGap": 20,
+        "rowGap": 20,
+        "limit": 0,
+        "resizeMode": "cover"
+      },
+      "styles": {
+        "container": {
+          "marginVertical": 15,
+          "marginHorizontal": 20
+        },
+        "title": {
+          "marginBottom": 15,
+          "fontSize": 20,
+          "fontWeight": "700",
+          "letterSpacing": 0.3
+        },
+        "imageContainer": {
+          "borderRadius": 20,
+          "backgroundColor": "#FFFFFF",
+          "shadowColor": "#000",
+          "shadowOffset": {
+            "width": 0,
+            "height": 2
+          },
+          "shadowOpacity": 0.1,
+          "shadowRadius": 4,
+          "elevation": 3
+        },
+        "text": {
+          "color": "#666666",
+          "textAlign": "center"
+        }
+      }
+    },
+    {
+      "id": "toys-infinite-grid-1",
+      "type": "infiniteProductGrid",
+      "title": "All Toys",
+      "collectionIds": [
+        "gid://shopify/Collection/507746582817"
+      ],
+      "productGridConfig": {
+        "numColumns": 2,
+        "pageSize": 20,
+        "initialLoad": 20
+      },
+      "styles": {
+        "container": {
+          "marginVertical": 15
+        },
+        "title": {
+          "marginBottom": 15,
+          "fontSize": 20,
+          "fontWeight": "700",
+          "paddingHorizontal": 20,
+          "letterSpacing": 0.3
+        }
+      }
+    }
+  ]
+}
